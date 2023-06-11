@@ -1,1 +1,1 @@
-Welcome to the Becode-Projects wiki!
+# Welcome to the Becode-Projects wiki!
